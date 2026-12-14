@@ -1,0 +1,191 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Patrick Hand', cursive;
+    background-color: #f6f3eb;
+    background-image: radial-gradient(rgba(180, 170, 155, 0.25) 1px, transparent 0);
+    background-size: 16px 16px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 15px;
+    color: #5c4b51;
+    position: relative;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 8%;
+    left: max(5%, calc(50% - 340px));
+    width: 280px;
+    height: 220px;
+    background-color: #cde0e5;
+    background-image:
+        repeating-linear-gradient(90deg, rgba(255,255,255,0.45) 0 14px, transparent 14px 28px),
+        repeating-linear-gradient(0deg, rgba(255,255,255,0.45) 0 14px, transparent 14px 28px),
+        repeating-linear-gradient(90deg, rgba(235, 190, 160, 0.35) 0 14px, transparent 3px 28px),
+        repeating-linear-gradient(0deg, rgba(235, 190, 160, 0.35) 0 3px, transparent 3px 28px);
+    clip-path: polygon(0 18%, 100% 0, 72% 100%, 15% 88%);
+    z-index: -2;
+    opacity: 0.9;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: min(650px, 96vw);
+    height: min(650px, 96vw);
+    background: repeating-linear-gradient(78deg, #e5b8c0, #e5b8c0 12px, #f2dce0 12px, #f2dce0 24px);
+    clip-path: polygon(
+        50% 0%, 63% 28%, 95% 15%, 76% 45%, 100% 65%, 68% 70%, 78% 100%, 50% 80%, 22% 100%, 32% 70%, 0% 65%, 24% 45%, 5% 15%, 37% 28%
+    );
+    z-index: -1;
+    opacity: 0.85;
+}
+
+main {
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+    position: relative;
+}
+
+.invite-title {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 1.35rem;
+    line-height: 1.6;
+    margin-bottom: 28px;
+    text-shadow: 2px 2px 0px #f6f3eb;
+}
+
+.invite-title span {
+    display: inline-block;
+    animation: bounce 1.6s ease-in-out infinite;
+    animation-delay: calc(0.08s * var(--i));
+}
+
+@keyframes bounce {
+    0%, 100% {transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+.scrapbook-thing {
+    position: relative;
+    background: #ffffff;
+    padding: 14px 14px 20px;
+    width: 240px;
+    margin: 0 auto 28px;
+    border-radius: 4px;
+    border: 1px solid #ece6da;
+    box-shadow: 0 6px 15px rgba(92, 75, 81, 0.12);
+    transform: rotate(-3deg);
+    transition: transform 0.25s ease;
+}
+
+.scrapbook-thing:hover {
+    transform: rotate(0deg) scale(1.03);
+}
+
+.washi-tape {
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%) rotate(2deg);
+    width: 95px;
+    height: 26px;
+    background-color: rgba(247, 231, 156, 0.88);
+    border-left: 2px dotted rgba(255, 255, 255, 0.9);
+    border-right: 2px dotted rgba(255, 255, 255, 0.9);
+    z-index: 2;
+}
+
+.party-hat {
+    position: absolute;
+    top: -38px;
+    right: -24px;
+    width: 75px;
+    transform: rotate(18deg);
+    z-index: 3;
+    pointer-events: none;
+}
+
+.party-hat img {
+    width: 100%;
+    height: auto;
+}
+
+.baby-pic {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 3px;
+    display: block;
+}
+
+.caption {
+    margin-top: 12px;
+    font-size: 1.35rem;
+    color: #c97b84;
+}
+
+.details {
+    background-color: #fbf7ef;
+    border: 2px solid #e5b8c0;
+    border-radius: 14px;
+    padding: 18px;
+    margin-bottom: 24px;
+    font-size: 1.3rem;
+    line-height: 1.6;
+}
+
+.details strong {
+    color: #c97b84;
+}
+
+.extra-stuff {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.extra-stuff br {
+    display: none;
+}
+
+.clickbutton {
+    display: inline-block;
+    width: 85%;
+    padding: 13px 20px;
+    background-color: #e5989b;
+    color: #fffdf6;
+    text-decoration: none;
+    font-size: 1.4rem;
+    border-radius: 50px;
+    border: 3px solid #b56576;
+    box-shadow: 0 5px 0 #b56576;
+    transition: background-color 0.2s ease,
+                transform 0.2s ease,
+                box-shadow 0.15s ease;
+}
+
+.clickbutton:hover {
+    background-color: #d88286;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0 #b56576;
+}
+
+.clickbutton:active {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 #b56576;
+}
