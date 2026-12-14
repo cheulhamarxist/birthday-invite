@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Birthday Invite</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://googleapis.com" />
+    <link rel="preconnect" href="https://gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Patrick+Hand&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main class="invite-card">
+      <h1 class="invite-title" aria-label="YOU'RE INVITED">
+        <span style="--i: 1; color: #ff595e">Y</span>
+        <span style="--i: 2; color: #ff924c">O</span>
+        <span style="--i: 3; color: #ffca3a">U</span>
+        <span style="--i: 4; color: #8ac926">'</span>
+        <span style="--i: 5; color: #1982c4">R</span>
+        <span style="--i: 6; color: #6a4c93">E</span>
+        <span style="--i: 7">&nbsp;</span>
+        <span style="--i: 8; color: #ff595e">I</span>
+        <span style="--i: 9; color: #ff924c">N</span>
+        <span style="--i: 10; color: #ffca3a">V</span>
+        <span style="--i: 11; color: #8ac926">I</span>
+        <span style="--i: 12; color: #1982c4">T</span>
+        <span style="--i: 13; color: #6a4c93">E</span>
+        <span style="--i: 14; color: #ff595e">D</span>
+        <span style="--i: 15; color: #ff924c">!</span>
+      </h1>
+      <div class="scrapbook-thing">
+        <div class="washi-tape"></div>
+        <div class="party-hat">
+          <img src="partyhat.png" alt="Party Hat" />
+        </div>
+        <img src="babyme.jpg" alt="cute bebeh me" class="baby-pic" />
+        <p class="caption">the birthday girl!!!</p>
+      </div>
+
+      <div class="details">
+        <p><strong>WHEN:</strong> Saturday, December 19th @ 1:00 PM</p>
+        <p><strong>WHERE:</strong> My house (RSVP FOR ADDRESS!!!!)</p>
+        <p><strong>THEME:</strong> Fancy Nancy</p>
+      </div>
+
+      <div class="extra-stuff">
+        <a
+          class="clickbutton"
+          href="https://forms.gle/k5BonhaSmqYeASss8"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          RSVP HERE!!
+        </a>
+        <br />
+        <a
+          class="clickbutton"
+          href="https://docs.google.com/document/d/1TZIM9R5wP25I4XXf9vHh1OeMZtwrkyR1vaeW5XX-rvY/edit?usp=sharing"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Birthday Wishlist!
+        </a>
+      </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+    <script>
+      const fancyColors = [
+        "#ff595e",
+        "#ff924c",
+        "#ffca3a",
+        "#8ac926",
+        "#1982c4",
+        "#6a4c93",
+        "#ff70a6",
+        "#ffd166",
+      ];
+
+      window.addEventListener("load", () => {
+        confetti({
+          particleCount: 100,
+          spread: 80,
+          origin: { y: 0.6 },
+          colors: fancyColors,
+        });
+      });
+    </script>
+  </body>
+</html>
