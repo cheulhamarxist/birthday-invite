@@ -1,3 +1,4 @@
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -128,6 +129,7 @@ main {
     width: 100%;
     height: 210px;
     object-fit: cover;
+    object-position: 45% 22%;
     border-radius: 3px;
     display: block;
 }
@@ -188,4 +190,12 @@ main {
 .clickbutton:active {
     transform: translateY(2px);
     box-shadow: 0 1px 0 #b56576;
+}
+
+.see-you {
+    font-size: 1.3rem;
+    color: #c97b84;
+    margin-top: 25px;
+    margin-left: 35px;
+    transform: rotate(-1deg);
 }
